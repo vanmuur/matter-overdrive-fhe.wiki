@@ -45,4 +45,4 @@ Current things to be worked on:
 * Making the plasma shield texture great again like in the 1.7.10 version
 * Making the Mad Scientist less rare so it can be found more often
 * Fixing the halth white android abilitys (cant be seen because of the edited textures) should be made like in the 1.7.10
-* making the red, blue, yellow pill like in the 1.7.10 version
+* making the red, blue, yellow pill texture like in the 1.7.10 version
