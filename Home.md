@@ -18,6 +18,7 @@ Current things to be worked on:
 * the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
 * giving every fluid its own name
 * Fixing the pill as dungenloot so it can be found
+* Fixing the halth white android abilitys (cant be seen because of the edited textures) should me made like in the 1.7.10
 
 
 
