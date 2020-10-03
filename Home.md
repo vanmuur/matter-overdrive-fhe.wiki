@@ -41,3 +41,4 @@ Current things to be worked on:
 * adding a visual scale at the phaser where you can see the mode like in the 1.7.10 version
 * adding an animation to the tritanium crates like the vanilla chest
 * adding an animation to the matter analyzer only when it work
+* Making the plasma shield texture great again like in the 1.7.10 version
