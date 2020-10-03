@@ -1,45 +1,43 @@
 Current things to be worked on:
-
-- Bugs:
-	- Reactor give out an infinity amount of energy
+### Bugs
+* Reactor give out an infinity amount of energy
 		(as much as the energy.storage in the config is)
-	- When the cloak shield is active it turns the screen white but it can be prevented by holding an item with a duravility bar
-	- Tritanium chests delete their inventory when they are interacted with a wrench
-	- Sighte crosshair and default crosshair from wepons overlaping
-	- Portable Decomposer pick uped items that are assaigned to it wont get decomposed
-	- Transport pipes crashes the game and make the world unplayable
-	- When holding a weapon and have a shader active the water sources (rivers, seas) can be seen throu the map
-	- The Transporter cant import the coordinate from the flash drive
-	- Mekanism support is broken till the last update
-	- some format errors in the descriptions from the android abilities
-	- plasma shield will only get activated automatically when you got hit already
-	- Fixing the wepons holding possition when the androids hold them
-	- Incendiary Filter updgrade dont put the target on fire
-	- When the charching station is placed and then destroyed with the two blocks above it the game will crash
-	- the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
-        - giving every fluid its own name
-	
-	
-- Not implemented
-	- Structures (Some quests wonk work beause come strcutures/parts are not implmented)
-	- Matter Pipes/Heavy Matter Pipes
-	- CompterCraft/OpenComputers isnt supported for the fusion reactor
-	- Dimensional Reactor cant be activated (finding out how it work)
-	- The two additional holo scopes (whitch can be implemented with crafttweaker to see them in NEI) wont show up in the matter overdrive tabs and also dont have a texture (dont know the name for the texture) 
-	
-	
--Ideas:
-  * You cant be charged with an wireless charger from EnderIO f.e.
-  * adding though as nails support so you dont get the effects when you are an android
-  * molecular inscriber should only have an animation when an item will be processed
-  * recycler will only have an animation when an item will be processed
-  * charching station will only have an animation when it it have power in its own power storage
-  * pattern storage should have this old strips at the side that will lighte when pattern drives in it
-  * allowing the rouge android spawner to be transparent so it wont be an xray tool
-  * When you are an android and you have an android part equiped the player skin wont change that part from the skin
-  * adding a visual scale at the phaser where you can see the mode like in the 1.7.10 version
-  * adding an animation to the tritanium crates like the vanilla chest
-  * adding an animation to the matter analyzer only when it work
+* When the cloak shield is active it turns the screen white but it can be prevented by holding an item with a duravility bar
+* Tritanium chests delete their inventory when they are interacted with a wrench
+* Sighte crosshair and default crosshair from wepons overlaping
+* Portable Decomposer pick uped items that are assaigned to it wont get decomposed
+* Transport pipes crashes the game and make the world unplayable
+* When holding a weapon and have a shader active the water sources (rivers, seas) can be seen throu the map
+* The Transporter cant import the coordinate from the flash drive
+* Mekanism support is broken till the last update
+* some format errors in the descriptions from the android abilities
+* plasma shield will only get activated automatically when you got hit already
+* Fixing the wepons holding possition when the androids hold them
+* Incendiary Filter updgrade dont put the target on fire
+* When the charching station is placed and then destroyed with the two blocks above it the game will crash
+* the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
+* giving every fluid its own name
 
-	
-	
+
+
+### Not implemented
+* Structures (Some quests wonk work beause come strcutures/parts are not implmented)
+* Matter Pipes/Heavy Matter Pipes
+* CompterCraft/OpenComputers isnt supported for the fusion reactor
+* Dimensional Reactor cant be activated (finding out how it work)
+* The two additional holo scopes (whitch can be implemented with crafttweaker to see them in NEI) wont show up in the matter overdrive tabs and also dont have a texture (dont know the name for the texture) 
+
+
+
+### Ideas
+* You cant be charged with an wireless charger from EnderIO f.e.
+* adding though as nails support so you dont get the effects when you are an android
+* molecular inscriber should only have an animation when an item will be processed
+* recycler will only have an animation when an item will be processed
+* charching station will only have an animation when it it have power in its own power storage
+* pattern storage should have this old strips at the side that will lighte when pattern drives in it
+* allowing the rouge android spawner to be transparent so it wont be an xray tool
+* When you are an android and you have an android part equiped the player skin wont change that part from the skin
+* adding a visual scale at the phaser where you can see the mode like in the 1.7.10 version
+* adding an animation to the tritanium crates like the vanilla chest
+* adding an animation to the matter analyzer only when it work
