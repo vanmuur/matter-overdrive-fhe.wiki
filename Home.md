@@ -28,16 +28,16 @@ Current things to be worked on:
 	
 	
 -Ideas:
-	- You cant be charged with an wireless charger from EnderIO f.e.
-	- adding though as nails support so you dont get the effects when you are an android
-	- molecular inscriber should only have an animation when an item will be processed
-	- recycler will only have an animation when an item will be processed
-	- charching station will only have an animation when it it have power in its own power storage
-	- pattern storage should have this old strips at the side that will lighte when pattern drives in it
-	- allowing the rouge android spawner to be transparent so it wont be an xray tool
-	- When you are an android and you have an android part equiped the player skin wont change that part from the skin
-	- adding a visual scale at the phaser where you can see the mode like in the 1.7.10 version
-	- adding an animation to the tritanium crates like the vanilla chest
+* - You cant be charged with an wireless charger from EnderIO f.e.
+* - adding though as nails support so you dont get the effects when you are an android
+* - molecular inscriber should only have an animation when an item will be processed
+* - recycler will only have an animation when an item will be processed
+* - charching station will only have an animation when it it have power in its own power storage
+* - pattern storage should have this old strips at the side that will lighte when pattern drives in it
+* - allowing the rouge android spawner to be transparent so it wont be an xray tool
+* - When you are an android and you have an android part equiped the player skin wont change that part from the skin
+* - adding a visual scale at the phaser where you can see the mode like in the 1.7.10 version
+* - adding an animation to the tritanium crates like the vanilla chest
 
 	
 	
