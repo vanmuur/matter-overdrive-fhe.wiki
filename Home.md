@@ -17,6 +17,7 @@ Current things to be worked on:
 * When the charching station is placed and then destroyed with the two blocks above it the game will crash
 * the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
 * giving every fluid its own name
+* Fixing the pill as dungenloot so it can be found
 
 
 
@@ -42,3 +43,4 @@ Current things to be worked on:
 * adding an animation to the tritanium crates like the vanilla chest
 * adding an animation to the matter analyzer only when it work
 * Making the plasma shield texture great again like in the 1.7.10 version
+* Making the Mad Scientist less rare so it can be found
