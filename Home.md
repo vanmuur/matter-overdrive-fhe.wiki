@@ -17,6 +17,7 @@ Current things to be worked on:
 	- Incendiary Filter updgrade dont put the target on fire
 	- When the charching station is placed and then destroyed with the two blocks above it the game will crash
 	- the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
+        - giving every fluid its own name
 	
 	
 - Not implemented
