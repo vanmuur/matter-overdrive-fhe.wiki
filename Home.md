@@ -18,6 +18,8 @@ Current things to be worked on:
 * the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
 * giving every fluid its own name
 * Fixing the pill as dungenloot so it can be found
+* picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
+* Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
 
 
 
