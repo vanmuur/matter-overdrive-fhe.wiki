@@ -19,6 +19,7 @@ Current things to be worked on:
 * giving every fluid its own name
 * Fixing the pill as dungenloot so it can be found
 * picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
+* Fixing the trading with the mad scientist so it is like in the 1.7.10 version
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
 
 
