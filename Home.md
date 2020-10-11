@@ -24,6 +24,7 @@ Current things to be worked on:
 * The power shot (holding left click to bundle energy to one powerful shot) doesnt work at the plasma shotgun
 * zooming does not work (not shure if this is a real issue because only the phaser and ion sniper are able to zoom in)
 * shot rebound module does not work (shots wont rebounce) (sorry if I understand the the function behind it or translated it wrong into my language)
+* Making the androids compatible with Mo Bends so they dont shoot above the player
 
 
 
