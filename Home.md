@@ -52,3 +52,4 @@ Current things to be worked on:
 * Making the Mad Scientist less rare so it can be found more often
 * Fixing the halth white android abilitys (cant be seen because of the edited textures) should be made like in the 1.7.10
 * making the red, blue, yellow pill texture like in the 1.7.10 version
+* Tritanium can be dyed with when a player righte klick on it with a dye
