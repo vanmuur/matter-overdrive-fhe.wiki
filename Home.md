@@ -60,3 +60,4 @@ Current things to be worked on:
 * adding an option for the omni toll and the phaser to switch the key function (righte/left mosue button)
 *adding a gui to the gravitational stabilizer so they can be muffled with the muffle upgrade
 *adding a warning system to the gravitational stabilizer so when the gravitational anomaly get feed very much by some crazy guys the lasers from it will be dark red to warn the player that the anomaly will eat (destroy) the reactor if it gets more feeded
+* giving the microwave a function so it can cook food and flashes when it cook fook
