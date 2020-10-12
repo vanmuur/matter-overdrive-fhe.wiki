@@ -55,3 +55,4 @@ Current things to be worked on:
 * Fixing the halth white android abilitys (cant be seen because of the edited textures) should be made like in the 1.7.10
 * making the red, blue, yellow pill texture like in the 1.7.10 version
 * Tritanium can be dyed with when a player righte klick on it with a dye (Can be undied by adding the crate into the crafting grid or/and righte click with a water bucket on it)
+* adding an option for the omni toll and the phaser to switch the key function (righte/left mosue button)
