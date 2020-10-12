@@ -58,3 +58,5 @@ Current things to be worked on:
 * making the red, blue, yellow pill texture like in the 1.7.10 version
 * Tritanium can be dyed with when a player righte klick on it with a dye (Can be undied by adding the crate into the crafting grid or/and righte click with a water bucket on it)
 * adding an option for the omni toll and the phaser to switch the key function (righte/left mosue button)
+*adding a gui to the gravitational stabilizer so they can be muffled with the muffle upgrade
+*adding a warning system to the gravitational stabilizer so when the gravitational anomaly get feed very much by some crazy guys the lasers from it will be dark red to warn the player that the anomaly will eat (destroy) the reactor if it gets more feeded
