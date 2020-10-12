@@ -26,6 +26,7 @@ Current things to be worked on:
 * shot rebound module does not work (shots wont rebounce) (sorry if I understand the the function behind it or translated it wrong into my language)
 * Making the androids compatible with Mo Bends so they dont shoot above the player
 * Tritanium Crate and Inscriber are wong placed (North, East, South, West) inside the Mad scientist villager house
+* enchanted items (nether crystal) doesnt show up righte in the Data Pay (example for this is the Hyper Speed Upgrade)
 
 
 
