@@ -25,6 +25,7 @@ Current things to be worked on:
 * zooming does not work (not shure if this is a real issue because only the phaser and ion sniper are able to zoom in)
 * shot rebound module does not work (shots wont rebounce) (sorry if I understand the the function behind it or translated it wrong into my language)
 * Making the androids compatible with Mo Bends so they dont shoot above the player
+* Tritanium Crate and Inscriber are wong placed (North, East, South, West) inside the Mad scientist villager house
 
 
 
@@ -53,4 +54,4 @@ Current things to be worked on:
 * Making the Mad Scientist less rare so it can be found more often
 * Fixing the halth white android abilitys (cant be seen because of the edited textures) should be made like in the 1.7.10
 * making the red, blue, yellow pill texture like in the 1.7.10 version
-* Tritanium can be dyed with when a player righte klick on it with a dye
+* Tritanium can be dyed with when a player righte klick on it with a dye (Can be undied by adding the crate into the crafting grid or/and righte click with a water bucket on it)
