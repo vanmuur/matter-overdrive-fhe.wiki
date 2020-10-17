@@ -29,6 +29,7 @@ Current things to be worked on:
 * Tritanium Crate and Inscriber are wong placed (North, East, South, West) inside the Mad scientist villager house
 * enchanted items (nether crystal) doesnt show up righte in the Data Pay (example for this is the Hyper Speed Upgrade)
 * Matter Analyzer task button doesnt have a name but inside the lang file the name path exist
+* Optifine causes a crash when smart animations is active
 
 
 
