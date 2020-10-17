@@ -8,7 +8,7 @@ Current things to be worked on:
 * Portable Decomposer pick uped items that are assaigned to it wont get decomposed
 * Transport pipes crashes the game and make the world unplayable
 * When holding a weapon and have a shader active the water sources (rivers, seas) can be seen throu the map
-* shaders will make the holo (from the Star Map, Weapon Station, Android Station) black
+* shaders will make the holos (from the Star Map, Weapon Station, Android Station)and 3D guies (Pattern Monitor, Contract Market, Fusion Reactor Controuler, Gravitational Stabiliezer) black
 * The Transporter cant import the coordinate from the flash drive
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
