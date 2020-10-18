@@ -30,6 +30,7 @@ Current things to be worked on:
 * enchanted items (nether crystal) doesnt show up righte in the Data Pay (example for this is the Hyper Speed Upgrade)
 * Matter Analyzer task button doesnt have a name but inside the lang file the name path exist
 * Optifine causes a crash when smart animations is active
+* when the inscriber have more done isolinear Circuits in his inventory on will fly and the other will be placed 1 or 2 pixels below the model and look out.
 
 
 
