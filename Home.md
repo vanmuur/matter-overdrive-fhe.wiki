@@ -39,6 +39,8 @@ Current things to be worked on:
 * matter analyzer energy bar flashes
 * matter analyzer sometimes stay at a power level and wont take more to fill its hole internal power storage
 * matter analyzer will only take as much power as is needed to scann the item.
+* the decomposer delets the items/wont decmose when it is placed at the same high as the space accelerator
+* the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 
 
 
