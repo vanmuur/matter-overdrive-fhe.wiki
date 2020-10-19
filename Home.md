@@ -36,6 +36,7 @@ Current things to be worked on:
 * showing the progress arrow only in the home tab from the machine
 * when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happends when also another machine is placed and connected at one side to the working decomoser (happends with and without matter storge upgrades)
 * the decomposer wont stop decomposing items when its internal buffer is full. The matter bar will start flickering.
+* matter analyzer energy bar flashes
 
 
 
