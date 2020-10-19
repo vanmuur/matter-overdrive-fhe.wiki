@@ -34,7 +34,7 @@ Current things to be worked on:
 * at the patter monitor guy there are two refresh buttons
 * when the player send two different requests at the matter replicator and the first is done the second will show the same block/item from the request before. Rejoining the world will fix that
 * showing the progress arrow only in the home tab from the machine
-* when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happends when also another machine is placed and connected at one side to the working decomoser (suggestion: the matter decomposer can pull mater he can only give matter to other machines)
+* when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happends when also another machine is placed and connected at one side to the working decomoser (happends with and without matter storge upgrades)
 * the decomposer wont stop decomposing items when its internal buffer is full. The matter bar will start flickering.
 
 
