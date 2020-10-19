@@ -37,6 +37,8 @@ Current things to be worked on:
 * when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happends when also another machine is placed and connected at one side to the working decomoser (happends with and without matter storge upgrades)
 * the decomposer wont stop decomposing items when its internal buffer is full. The matter bar will start flickering.
 * matter analyzer energy bar flashes
+* matter analyzer sometimes stay at a power level and wont take more to fill its hole internal power storage
+* matter analyzer will only take as much power as is needed to scann the item.
 
 
 
