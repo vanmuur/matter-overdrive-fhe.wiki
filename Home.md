@@ -32,6 +32,7 @@ Current things to be worked on:
 * Optifine causes a crash when smart animations is active
 * when the inscriber have more done isolinear Circuits in his inventory one will fly above the survace texture and a second will be placed 1 or 2 pixels below the model and look out at the left side.
 * at the patter monitor guy there are two refresh buttons
+* when the player send two different requests at the matter replicator and the first is done the second will show the same block/item from the request before. Rejoining the world will fix that
 
 
 
