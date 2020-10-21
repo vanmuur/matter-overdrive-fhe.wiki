@@ -41,6 +41,7 @@ Current things to be worked on:
 * matter analyzer/decomposer will only take as much power as is needed to work.
 * the decomposer delets the items/wont decmose when it is placed at the same high as the space accelerator
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
+* the gravitational anomaly world spawn is broken. They spawn too much
 
 
 
