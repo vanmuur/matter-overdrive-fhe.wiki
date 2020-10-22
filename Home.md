@@ -42,6 +42,7 @@ Current things to be worked on:
 * the decomposer delets the items/wont decmose when it is placed at the same high as the space accelerator
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 * the gravitational anomaly world spawn is broken. They spawn too much
+* fusion reactor controler projection show up wrong
 
 
 
