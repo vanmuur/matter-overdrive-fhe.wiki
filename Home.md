@@ -9,7 +9,12 @@ Current things to be worked on:
 * Transport pipes crashes the game and make the world unplayable
 * When holding a weapon and have a shader active the water sources (rivers, seas) can be seen throu the map
 * shaders will make the holos (from the Star Map, Weapon Station, Android Station)and 3D guies (Pattern Monitor, Contract Market, Fusion Reactor Controuler, Gravitational Stabiliezer) black
-* The Transporter cant import the coordinate from the flash drive
+* The Transporter cant import the coordinate from the flash drive - I just tested on 0.1.7 and everything seems to be working correctly. You:
+  1. Shift-click a block with the transport flash drive.
+  2. Put the transport flash drive in the transporter.
+  3. Create a new destination.
+  4. Click "import".
+  5. Profit.
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
