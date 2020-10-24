@@ -43,7 +43,7 @@ Current things to be worked on:
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controler projection show up wrong
-
+* matter container cannot take matter plasma from decomposer and put it in other machines.
 
 
 ### Not implemented
