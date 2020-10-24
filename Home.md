@@ -4,7 +4,7 @@ Current things to be worked on:
 		(as much as the energy.storage in the config is)
 * When the cloak shield is active it turns the screen white but it can be prevented by holding an item with a duravility bar
 * Tritanium chests delete their inventory when they are interacted with a wrench
-* Sighte crosshair and default crosshair from wepons overlaping
+* Sighte crosshair and default crosshair from wepons overlaping - Is this really a bug? It seems intentional.
 * Portable Decomposer pick uped items that are assaigned to it wont get decomposed
 * Transport pipes crashes the game and make the world unplayable
 * When holding a weapon and have a shader active the water sources (rivers, seas) can be seen throu the map
