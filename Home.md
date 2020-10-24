@@ -22,7 +22,7 @@ Current things to be worked on:
 * Incendiary Filter upgrade dont put the target on fire
 * When the charching station is placed and then destroyed with the two blocks above it the game will crash
 * the two hitboxes above the base block from the charging station will despawn when the player rejoin the world/server
-* giving every fluid its own name
+* giving every fluid its own name - What does this mean? I checked both molten tritanium and matter plasma, and they both have a name.
 * Fixing the pill as dungeon loot so it can be found
 * picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
 * Fixing the trading with the mad scientist so it is like in the 1.7.10 version
