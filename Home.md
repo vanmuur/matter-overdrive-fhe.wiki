@@ -13,12 +13,12 @@ Current things to be worked on:
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
-* Fixing the wepons holding possition when the androids hold them
-* Incendiary Filter updgrade dont put the target on fire
+* Fixing the wepons holding position when the androids hold them
+* Incendiary Filter upgrade dont put the target on fire
 * When the charching station is placed and then destroyed with the two blocks above it the game will crash
-* the two hitboxes obove the base block from the charching station will despawn when the player rejoin the world/server
+* the two hitboxes above the base block from the charging station will despawn when the player rejoin the world/server
 * giving every fluid its own name
-* Fixing the pill as dungenloot so it can be found
+* Fixing the pill as dungeon loot so it can be found
 * picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
 * Fixing the trading with the mad scientist so it is like in the 1.7.10 version
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
@@ -43,7 +43,7 @@ Current things to be worked on:
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controler projection show up wrong
-* matter container cannot take matter plasma from decomposer and put it in other machines.
+* ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
 
 
 ### Not implemented
