@@ -49,3 +49,4 @@
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
 * Transporters are not effected by the redstone mode (low, highe, disabled)
 * Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
+* The shown up matter value at items/blocks is wrong
