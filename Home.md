@@ -1,1 +1,2 @@
-test
+This project is in a snapshot state so please do not expect too much because there are still some bad bugs.
+Feel free to test the test versions and report the bugs you find when you test them to help us out but please check first the bug page if the bug isn not already on the list!
