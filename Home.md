@@ -50,7 +50,7 @@ Current things to be worked on:
 * fusion reactor controler projection show up wrong
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
 * Transporters are not effected by the redstone mode (low, highe, disabled)
-* Transporters will the player always teleport in the top left corner (when you look at north) and not into the senter
+* Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
 
 
 ### Not implemented
