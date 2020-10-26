@@ -25,6 +25,7 @@
 * picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
 * Fixing the trading with the mad scientist so it is like in the 1.7.10 version
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
+* Tthe Mad Scientist spawn is very rare but it will nearly always spawn in the mutated_mesa_clear_rock biome (tested with Lonely Biomes)
 * The power shot (holding left click to bundle energy to one powerful shot) doesnt work at the plasma shotgun
 * zooming does not work (not shure if this is a real issue because only the phaser and ion sniper are able to zoom in)
 * shot rebound module does not work (shots wont rebounce) (sorry if I understand the the function behind it or translated it wrong into my language)
