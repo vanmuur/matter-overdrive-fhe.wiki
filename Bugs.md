@@ -13,6 +13,8 @@
   3. Create a new destination.
   4. Click "import".
   5. Profit.
+* when the player have more transporter stacked and place one the others will get a configured tag and when one of them is placed their internal energy buffer will be at 0/0
+* the matter tank will only refresh (show how much matter is inside the transporter) when a new name is created
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
