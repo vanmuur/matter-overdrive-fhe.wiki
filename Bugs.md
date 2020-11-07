@@ -18,6 +18,7 @@
 * the transporters doesnt use matter when they teleport an entity
 * Transporters are not effected by the redstone mode (low, highe, disabled)
 * Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
+* The energy value from thze transporter will increase and not decrease when the transporter has been used
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
