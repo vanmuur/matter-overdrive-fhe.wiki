@@ -53,4 +53,5 @@
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controler projection show up wrong
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
+* Matter container bugs out if your inventory is full and you have multiple matter containers in your one slot.
 * The shown up matter value at items/blocks is wrong
