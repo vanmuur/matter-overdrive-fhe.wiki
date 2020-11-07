@@ -14,8 +14,10 @@
   4. Click "import".
   5. Profit.
 * when the player have more transporter stacked and place one the others will get a configured tag and when one of them is placed their internal energy buffer will be at 0/0
-* the matter tank will only refresh (show how much matter is inside the transporter) when a new name is created
+* the matter tank from the transporter will only refresh (show how much matter is inside the transporter) when a new name is created
 * the transporters doesnt use matter when they teleport an entity
+* Transporters are not effected by the redstone mode (low, highe, disabled)
+* Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
@@ -51,6 +53,4 @@
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controler projection show up wrong
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
-* Transporters are not effected by the redstone mode (low, highe, disabled)
-* Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
 * The shown up matter value at items/blocks is wrong
