@@ -55,7 +55,7 @@
 * matter analyzer sometimes stay at a power level and wont take more to fill its whole internal power storage
 * matter analyzer/decomposer will only take as much power as is needed to work.
 * the decomposer deletes the items/wont decompose when it is placed at the same high as the space accelerator
-* the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
+* ~~the decomposer will have the active texture when there is an item that should be decompose and the internal energy buffer is empty~~ - Fixed. (Don't remember what version) (VanMuur)
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controller projection show up wrong
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
