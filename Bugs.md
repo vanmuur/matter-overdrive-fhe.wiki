@@ -25,7 +25,10 @@
 * plasma shield will only get activated automatically when you got hit already
 * Fixing the weapons holding position when the androids hold them
 * Incendiary Filter upgrade don't put the target on fire
+  * The I.F. will only work with the plasma rifle, not the ion sniper, even though it works in the latter.
+  * The code is set up to cause fire damage, but doesn't seem to be triggering it. I think it's a 1.7 vs. 1.12 difference.
 * When the charging station is placed and then destroyed with the two blocks above it the game will crash
+  * I can not reproduce this problem (VanMuur)
 * the two hitboxes above the base block from the charging station will despawn when the player rejoin the world/server
 * giving every fluid its own name - What does this mean? I checked both molten tritanium and matter plasma, and they both have a name.
 * Fixing the pill as dungeon loot so it can be found
