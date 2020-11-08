@@ -16,16 +16,16 @@
   5. Profit.
 * when the player have more transporter stacked and place one the others will get a configured tag and when one of them is placed their internal energy buffer will be at 0/0
 * the matter tank from the transporter will only refresh (show how much matter is inside the transporter) when a new name is created
-* the transporters doesnt use matter when they teleport an entity
-* Transporters are not effected by the redstone mode (low, highe, disabled)
-* Transporters will the player always teleport in the top left corner (when you look at north) and not into the center
-* The energy value from thze transporter will increase and not decrease when the transporter has been used
+* ~~the transporters doesnt use matter when they teleport an entity~~ - Fixed in 0.1.8.1
+* ~~Transporters are not effected by the redstone mode (low, highe, disabled)~~ - Fixed in 0.1.8.1
+* ~~Transporters will the player always teleport in the top left corner (when you look at north) and not into the center~~ - Fixed in 0.1.8
+* ~~The energy value from thze transporter will increase and not decrease when the transporter has been used~~ - Fixed in 0.1.8
 * Mekanism support is broken till the last update
 * some format errors in the descriptions from the android abilities
 * plasma shield will only get activated automatically when you got hit already
-* Fixing the wepons holding position when the androids hold them
-* Incendiary Filter upgrade dont put the target on fire
-* When the charching station is placed and then destroyed with the two blocks above it the game will crash
+* Fixing the weapons holding position when the androids hold them
+* Incendiary Filter upgrade don't put the target on fire
+* When the charging station is placed and then destroyed with the two blocks above it the game will crash
 * the two hitboxes above the base block from the charging station will despawn when the player rejoin the world/server
 * giving every fluid its own name - What does this mean? I checked both molten tritanium and matter plasma, and they both have a name.
 * Fixing the pill as dungeon loot so it can be found
@@ -34,12 +34,12 @@
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
 * Tthe Mad Scientist spawn is very rare but it will nearly always spawn in the mutated_mesa_clear_rock biome (tested with Lonely Biomes)
 * The power shot (holding left click to bundle energy to one powerful shot) doesnt work at the plasma shotgun
-* zooming does not work (not shure if this is a real issue because only the phaser and ion sniper are able to zoom in)
-* shot rebound module does not work (shots wont rebounce) (sorry if I understand the the function behind it or translated it wrong into my language)
-* Making the androids compatible with Mo Bends so they dont shoot above the player
-* Tritanium Crate and Inscriber are wong placed (North, East, South, West) inside the Mad scientist villager house
-* enchanted items (nether crystal) doesnt show up righte in the Data Pay (example for this is the Hyper Speed Upgrade)
-* Matter Analyzer task button doesnt have a name but inside the lang file the name path exist
+* zooming does not work (not sure if this is a real issue because only the phaser and ion sniper are able to zoom in)
+* shot rebound module does not work (shots wont re-bounce) (sorry if I understand the the function behind it or translated it wrong into my language)
+* Making the androids compatible with Mo Bends so they don't shoot above the player
+* Tritanium Crate and Inscriber are wrong placed (North, East, South, West) inside the Mad scientist villager house
+* enchanted items (nether crystal) doesn't show up right in the Data Pay (example for this is the Hyper Speed Upgrade)
+* Matter Analyzer task button doesn't have a name but inside the lang file the name path exist
 * Optifine causes a crash when smart animations is active
 * when the inscriber have more done isolinear Circuits in his inventory one will fly above the survace texture and a second will be placed 1 or 2 pixels below the model and look out at the left side.
 * at the patter monitor guy there are two refresh buttons
@@ -50,7 +50,7 @@
 * matter analyzer energy bar flashes
 * matter analyzer sometimes stay at a power level and wont take more to fill its whole internal power storage
 * matter analyzer/decomposer will only take as much power as is needed to work.
-* the decomposer delets the items/wont decmose when it is placed at the same high as the space accelerator
+* the decomposer deletes the items/wont decompose when it is placed at the same high as the space accelerator
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 * the gravitational anomaly world spawn is broken. They spawn too much
 * fusion reactor controler projection show up wrong
