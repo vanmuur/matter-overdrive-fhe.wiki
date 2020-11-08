@@ -63,3 +63,4 @@
   * Trying to get the matter container to drop if you have a full inventory is difficult in 1.12.2, unless I'm missing something. (VanMuur)
 * The shown up matter value at items/blocks is wrong
   * Please give more detail to this bug.
+* When journeys map is installed and the player hold the data pad in the hand the way points can bee seen through the map
