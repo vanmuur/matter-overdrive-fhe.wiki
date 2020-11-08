@@ -37,7 +37,7 @@
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
 * Tthe Mad Scientist spawn is very rare but it will nearly always spawn in the mutated_mesa_clear_rock biome (tested with Lonely Biomes)
 * The power shot (holding left click to bundle energy to one powerful shot) doesnt work at the plasma shotgun
-* zooming does not work (not sure if this is a real issue because only the phaser and ion sniper are able to zoom in)
+* ~~zooming does not work (not sure if this is a real issue because only the phaser and ion sniper are able to zoom in)~~ - Zooming works now. The code was set up to only accept a right-click to zoom. It now zooms on the "use item" keypress.
 * shot rebound module does not work (shots wont re-bounce) (sorry if I understand the the function behind it or translated it wrong into my language)
 * Making the androids compatible with Mo Bends so they don't shoot above the player
 * Tritanium Crate and Inscriber are wrong placed (North, East, South, West) inside the Mad scientist villager house
