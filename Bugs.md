@@ -35,7 +35,7 @@
 * picking the Mad Scientist spawn egg from jei will spawn the Mad Scientist but sometimes with a random job from the other villagers (see trade and name)
 * Fixing the trading with the mad scientist so it is like in the 1.7.10 version
 * Finding out the difference between the Mad Scientist and the Mad Scientist Junkie
-* Tthe Mad Scientist spawn is very rare but it will nearly always spawn in the mutated_mesa_clear_rock biome (tested with Lonely Biomes)
+* The Mad Scientist spawn is very rare but it will nearly always spawn in the mutated_mesa_clear_rock biome (tested with Lonely Biomes)
 * The power shot (holding left click to bundle energy to one powerful shot) doesnt work at the plasma shotgun
 * ~~zooming does not work (not sure if this is a real issue because only the phaser and ion sniper are able to zoom in)~~ - Zooming works now. The code was set up to only accept a right-click to zoom. It now zooms on the "use item" keypress.
 * shot rebound module does not work (shots wont re-bounce) (sorry if I understand the the function behind it or translated it wrong into my language)
@@ -44,19 +44,22 @@
 * enchanted items (nether crystal) doesn't show up right in the Data Pay (example for this is the Hyper Speed Upgrade)
 * Matter Analyzer task button doesn't have a name but inside the lang file the name path exist
 * Optifine causes a crash when smart animations is active
-* when the inscriber have more done isolinear Circuits in his inventory one will fly above the survace texture and a second will be placed 1 or 2 pixels below the model and look out at the left side.
-* at the patter monitor guy there are two refresh buttons
+* when the inscriber have more done isolinear Circuits in his inventory one will fly above the surface texture and a second will be placed 1 or 2 pixels below the model and look out at the left side.
+* ~~at the patter monitor guy there are two refresh buttons~~ - This should be fixed.
 * when the player send two different requests at the matter replicator and the first is done the second will show the same block/item from the request before. Rejoining or re looking the machine will fix that
 * showing the progress arrow only in the home tab from the machine
-* when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happends when also another machine is placed and connected at one side to the working decomoser (happends with and without matter storge upgrades)
+  * The problem with this bug/feature is that the progress arrow is tied to the page layout. So if I move it between pages, or try to hide it from other pages, its shape gets squeezed and ruined. (VanMuur)
+* when two decomposer placed together that they are connected at one side and one decomposer decomose an item the other will take that matter. this also happens when also another machine is placed and connected at one side to the working decomposer (happens with and without matter storage upgrades)
 * the decomposer wont stop decomposing items when its internal buffer is full. The matter bar will start flickering.
-* matter analyzer energy bar flashes
+* ~~matter analyzer energy bar flashes~~ - Should be fixed now (I don't remember what version) (VanMuur)
 * matter analyzer sometimes stay at a power level and wont take more to fill its whole internal power storage
 * matter analyzer/decomposer will only take as much power as is needed to work.
 * the decomposer deletes the items/wont decompose when it is placed at the same high as the space accelerator
 * the decomposer will have the active texture when there is an item that should be decomose and the internal energy buffer is emty
 * the gravitational anomaly world spawn is broken. They spawn too much
-* fusion reactor controler projection show up wrong
+* fusion reactor controller projection show up wrong
 * ~~matter container cannot take matter plasma from decomposer and put it in other machines.~~ - Fixed in version 0.1.7
 * Matter container bugs out if your inventory is full and you have multiple matter containers in your one slot.
+  * Trying to get the matter container to drop if you have a full inventory is difficult in 1.12.2, unless I'm missing something. (VanMuur)
 * The shown up matter value at items/blocks is wrong
+  * Please give more detail to this bug.
