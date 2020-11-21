@@ -15,6 +15,7 @@
   4. Click "import".
   5. Profit.
 * when the player have more transporter stacked and place one the others will get a configured tag and when one of them is placed their internal energy buffer will be at 0/0
+  * I'm very confused as to where this bug is occurring. It seems like the instances are linked through class variables, but everything is being instantiated properly. A possible rework is to create the class from scratch and build it up to see where the problem lies.
 * the matter tank from the transporter will only refresh (show how much matter is inside the transporter) when a new name is created
 * ~~the transporters doesnt use matter when they teleport an entity~~ - Fixed in 0.1.8.1
 * ~~Transporters are not effected by the redstone mode (low, highe, disabled)~~ - Fixed in 0.1.8.1
