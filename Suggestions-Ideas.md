@@ -20,3 +20,4 @@
 * giving the microwave a function so it can cook food and flashes when it cook food
 * adding that the matter analyzer wont scan an item when there is no storage left
 * allowing the modular inscriber to have more than one Isolated circuit in its internal inventory that can be upgraded
+* adding a machine to grab the gravity anomaly and place it at another position. The name for it would be Anomaly Grabber/Relocator
