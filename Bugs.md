@@ -65,4 +65,4 @@
 * The shown up matter value at items/blocks is wrong
   * Please give more detail to this bug.
 * When journeys map is installed and the player hold the data pad in the hand the way points can bee seen through the map
-*Tthe sniper scope decreases phaser rifle range to 2b, damage to 2, and bumps speed to 1200 s/m which causes an instant overheat
+*The sniper scope decreases phaser rifle range to 2b, damage to 2, and bumps speed to 1200 s/m which causes an instant overheat
